@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-henrys-law-gas-solubility",
+  "version": "1.0.0",
+  "description": "Henry's law in Arabic: how much gas dissolves at a partial pressure, the constant from measurements, and the pressure a target concentration needs",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["chemistry", "henry's law", "solubility", "gases", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
